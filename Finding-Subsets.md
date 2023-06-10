@@ -1,1 +1,0 @@
-Task: Given a list, find all subsets of the list (treating each list element as unique)
