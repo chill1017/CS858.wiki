@@ -2,4 +2,16 @@ We need to use ```agate``` for this class. Here's what I've learned about how to
 ```
 ssh ckh1017@agate.cs.unh.edu
 ```
-and then enter the normal UNH password. Now everything will be done on their machine. Next I'll try to figure out how to get code I develop locally to run on that machine...
+and then enter the normal UNH password. Now everything will be done on their machine. The same commands will work as usual. Play away!
+
+**File Transfer**
+
+From my local machine, say I want to transfer a file to ```agate```. Use, e.g., the command(s)
+```
+scp ./subsets.c ckh1017@agate.cs.unh.edu:
+scp ./build.sh ckh1017@agate.cs.unh.edu:
+```
+and then enter your UNH password when prompted. To copy in the other direction (still being typed into my local machine, _not_ through an ```ssh``` port!) use, e.e., the command
+```
+scp ckh1017@agate.cs.unh.edu:/home/csu/ckh1017/testfile.txt ./
+```
