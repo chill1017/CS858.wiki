@@ -10,3 +10,7 @@ int *pointer = &num;
 This defines a pointer which points at the memory location of ```num```.
 
 The ```*``` character also acts as sort of an operator with pointers. If, below the previous code, we write ```printf(%d\n", *pointer);``` we'd see the output of ```77```. So we can access the data at the location of ```pointer``` by using ```*```. This is exemplified by noticing that ```printf(%d\n", *&num);``` also gives an output of ```77```.
+
+**Arrays**
+
+An array declaration can be one such as ```int arr[3] = {45,99,69};``` or ```int arr[] = {45,99,69};```. In the second case the compiler automatically allocates the correct memory for ```arr```.
