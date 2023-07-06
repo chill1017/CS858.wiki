@@ -1,4 +1,4 @@
-Welcome to the Algorithms_Notes wiki!
+Dumping ground for my incoherent, but hopefully correct ramblings as I (re)learn C and learn algorithms.
 
 [[Setup]]
 
