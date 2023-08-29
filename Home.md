@@ -8,3 +8,6 @@ Dumping ground for my incoherent, but hopefully correct ramblings as I (re)learn
 
 [[Flags, Errors, Warnings, and Syntax]]
 
+[[Assignment 1]]
+
+
