@@ -17,5 +17,4 @@ int count_sort(int arr[], int n, int k){
     free(output);
 ```
 
-# Second issue:
 
