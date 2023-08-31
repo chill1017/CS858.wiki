@@ -1,3 +1,5 @@
+# Counting Sort
+
 **First issue:**
 Writing something like
 ```
@@ -39,4 +41,21 @@ Actually, I'm even more of an idiot than I thought. I'm a mega-meta idiot. Writi
  output_from_array(outfile, ary, n);
 ```
 What this tells me, though, is that ```do_sort``` expects our functions to modify the input array! I believe this is called "modifying in place." With this knowledge I feel confident I can finish ```counting_sort```.
+
+**Working**
+
+Two big things I had to change:
+1) [bit shifting](https://stackoverflow.com/questions/141525/what-are-bitwise-shift-bit-shift-operators-and-how-do-they-work) to loop over all n-bit numbers
+
+2) Subtracting 1 in the final reassignment to get the counts correct:
+```
+/* fill output */
+    for(i=0; i<n; i++){
+        A = arr[n-i-1];
+        B = counts[A];
+        output[ B-1 ] = A;
+        counts[ A ]--;
+    }
+```
+Note ```B-1```.
 
