@@ -15,3 +15,7 @@ and then enter your UNH password when prompted. To copy in the other direction (
 ```
 scp ckh1017@agate.cs.unh.edu:/home/csu/ckh1017/testfile.txt ./
 ```
+
+**Assignment Submissions**
+
+Copying over an entire directory hasn't worked for me yet. Referencing [this](https://superuser.com/questions/449348/copy-a-whole-folder-from-a-remote-computer) page as a first attempt.
