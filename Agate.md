@@ -18,4 +18,4 @@ scp ckh1017@agate.cs.unh.edu:/home/csu/ckh1017/testfile.txt ./
 
 **Assignment Submissions**
 
-Copying over an entire directory hasn't worked for me yet. Referencing [this](https://superuser.com/questions/449348/copy-a-whole-folder-from-a-remote-computer) page as a first attempt.
+When submitting an assignment use, e.g., the command ```scp -r ~/Documents/UNH/Fall23/CS858/asst1/ ckh1017@agate.cs.unh.edu:~```. This will copy, in this case, the directory ```asst1``` to ```/home/csu/ckh1017```, the location that I land in when I first ```ssh``` into agate.
