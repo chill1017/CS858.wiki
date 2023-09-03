@@ -19,3 +19,5 @@ scp ckh1017@agate.cs.unh.edu:/home/csu/ckh1017/testfile.txt ./
 **Assignment Submissions**
 
 When submitting an assignment use, e.g., the command ```scp -r ~/Documents/UNH/Fall23/CS858/asst1/ ckh1017@agate.cs.unh.edu:~```. This will copy, in this case, the directory ```asst1``` to ```/home/csu/ckh1017```, the location that I land in when I first ```ssh``` into agate.
+
+Additionally, ```sort-harness``` and ```sort-ints-reference``` need to be present and executable when testing (i.e., when using the command ```./sort-harness ...```).
