@@ -88,3 +88,9 @@ for(i=0; i<n; i++){
             counts[ A ]--;
         }
 ```
+
+
+**Takeaways**
+
+* Run everything before testing formally
+* scp to agate to do formal testing. Small tests locally
