@@ -2,7 +2,7 @@ Dumping ground for my incoherent, but hopefully correct ramblings as I (re)learn
 
 [[Setup]]
 
-[[Agate]]
+[[Agate and Bash]]
 
 [[Monkey C, mokey do]]
 
