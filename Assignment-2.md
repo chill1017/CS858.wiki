@@ -13,3 +13,12 @@ I didn't get into growing arrays, but I'm pretty sure I shrunk ```L``` and ```R`
 L = realloc(L, M * sizeof(unsigned long) );
 R = realloc(R, N * sizeof(unsigned long) );
 ```
+DO NOT DO THIS!! Turns out this was a really bad idea. Instead, once again, I learned to follow the book's pseudocode.
+
+**Read the Book**
+
+I tried to do things from a "whole array perspective" instead of from a "subarray perspective." This was a terrible idea. Don't try to outsmart the textbook. You might think they're not considering your specific situation, but so far it seems like they have been...
+
+**Stupid Mistakes**
+
+Very many small annoying mistakes this time. In particular, the leading index of a subarray is, in general, not 0! 
