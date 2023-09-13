@@ -1,3 +1,9 @@
+**Bash Things**
+
+```cd ~/.ssh``` for shortcut to ```agate```
+
+```alias algo='cd ~/Documents/UNH/Fall23/CS858' for shortcut to directory
+
 We need to use ```agate``` for this class. Here's what I've learned about how to use this computer so far. First off, connect by the command
 ```
 ssh ckh1017@agate.cs.unh.edu
