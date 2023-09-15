@@ -1,5 +1,5 @@
 **Pointers**
 
-```->``` vs ```.``` notation. 
+```->``` vs ```.``` notation. ```char *``` are strings; ```char **``` are pointers to strings.
 
 ```*``` vs ```&```
