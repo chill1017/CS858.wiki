@@ -5,4 +5,12 @@
 ```*``` vs ```&```
 
 **Small Errors**
+FOLLOW THE SKELETON CODE!
+
+**Valgrind**
+
+Add ```-g``` flag in the makefile, compile, then run, eg,
+```
+valgrind --track-origins=yes --dsymutil=yes ./babble_debug hashtable bad 50 < tiny.txt
+```
 
