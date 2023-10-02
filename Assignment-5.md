@@ -12,3 +12,27 @@ The function ```trie_spell_check``` takes the arguments ```char *dict[], unsigne
 * Iterate through ```wfile```, checking each word against the trie
 
 **Command line argument deletion**
+
+
+
+**Implicit Topology**
+
+Computer science has a lot of implicit topology. There are shapes to programs and data structures, but they're not always obvious. It's not drawn as a picture sometimes. For example, the control flow of ```trie_spell_check``` is as follows (```edits``` is a nonnegative integer):
+```
+trie_spell_check(..edits..)
+|
+v
+check_trie(..edits..)
+|
+v
+check_trie_edits(..edits..)   <----
+|                                 |
+v                                 |
+check_trie_subs(..edits..)        |
+|                                 |
+v                                 |
+try_trie_edit(..edits..)          |
+|                                 |
+v                                 |
+check_trie_edits(..edits-1..) --->|
+```
