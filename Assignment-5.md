@@ -36,3 +36,7 @@ try_trie_edit(..edits..)          |
 v                                 |
 check_trie_edits(..edits-1..) --->|
 ```
+
+**Suggestions**
+
+I tried to be lazy and not use a trie. Using my lazy method I got loads of duplicate suggestions. So I need to just make a trie for suggestions, add to it when I compute a suggestion, then output the contents to the file.
