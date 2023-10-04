@@ -18,4 +18,5 @@ Dumping ground for my incoherent, but hopefully correct ramblings as I (re)learn
 
 [[Assignment 5]]
 
+[[Assignment 6]]
 
