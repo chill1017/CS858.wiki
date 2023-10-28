@@ -10,7 +10,7 @@ or
 ```
 d[i] - deltaGtr(k[i-1],d[i-1])*(k[i-1] - d[i-1])
 ```
-where we define
+where we define (in analogy to $\delta_{x>y}$
 ```
 int deltaGtr(int x, int y)
 {
